@@ -1,7 +1,7 @@
 [project]
 name = "obsidian-vault-checker"
 version = "0.1.0"
-description = "Add your description here"
+description = "Check an Obsidian vault for broken links, orphan files, empty files, and tags"
 readme = "README.md"
 authors = [
     { name = "Robert Stults", email = "rancoras@gmail.com" }
