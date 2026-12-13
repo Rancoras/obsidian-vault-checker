@@ -12,8 +12,8 @@ This table describes what is expected of the `test_vault` folder.  That is the t
 | Check   | Expected |
 |---------|----------|
 | Broken links | `index.md` -> missing notes |
-| Orphans      | `lonely.md`, `empty.md` |
-| Empty files  | `empty.md` |
+| Orphans      | `lonely.md`, `empty.md`, `only_blank_lines.md` |
+| Empty files  | `empty.md`, `only_blank_lines.md` |
 | Tags         | `ideas.md`: python, project |
 
 ## Questions for Later

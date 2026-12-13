@@ -7,6 +7,7 @@ def main() -> None:
     file_names = set()
     linked_notes = set()
     never_orphans = {"index"}
+    empty_files = set()
 
     # Collect all note names first, so links to notes later in the list aren't flagged as broken
     # Read the file name stems into the set
@@ -15,15 +16,22 @@ def main() -> None:
 
     print("Broken Links:")
 
-    # Check for missing files in the links and handle orphans
+    # Check for missing files in the links and handle orphans and empty files
     for p in file_paths:
         file_contents = p.read_text()
         links = re.findall(r"\[\[(.*?)\]\]", file_contents)
+        if not file_contents.strip():
+            empty_files.add(p.name)
         for link in links:
             linked_notes.add(link)
             if link not in file_names:
                 print(f"{p.name} -> {link}")
+    # Handle orphans
     print("Orphans:")
     orphans = file_names - linked_notes - never_orphans
     for name in sorted(orphans):
         print(f"{name}.md")
+    # Handle empty files
+    print("Empty Files:")
+    for name in sorted(empty_files):
+        print(name)
