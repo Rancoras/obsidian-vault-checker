@@ -3,7 +3,7 @@
 ## Description
 
 This application was written for the first personal project in my Boot.dev DevOps course.
-It will check an Obsidian vault for broken links, orphan files, empty files, and tags.
+It checks an Obsidian vault for broken links, orphan files, empty files, and tags.
 
 ## Expected Results
 
@@ -15,6 +15,20 @@ This table describes what is expected of the `test_vault` folder.  That is the t
 | Orphans      | `lonely.md`, `empty.md`, `only_blank_lines.md` |
 | Empty files  | `empty.md`, `only_blank_lines.md` |
 | Tags         | `ideas.md`: python, project |
+
+## Sample Output
+
+Broken Links:
+index.md -> missing notes
+Orphans:
+empty.md
+lonely.md
+only_blank_lines.md
+Empty Files:
+empty.md
+only_blank_lines.md
+Tags:
+ideas.md: python, project
 
 ## Questions for Later
 
@@ -28,3 +42,4 @@ This table describes what is expected of the `test_vault` folder.  That is the t
 Currently the path is hard coded for testing.
 Run the app with `uv run obsidian-vault-checker`.
 Do not run this against a live Obsidian vault just yet.
+The program must be run from the project root because test_vault is a relative path.
