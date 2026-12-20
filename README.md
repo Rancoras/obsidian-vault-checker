@@ -18,6 +18,7 @@ This table describes what is expected of the `test_vault` folder.  That is the t
 
 ## Sample Output
 
+```text
 Broken Links:
 index.md -> missing notes
 Orphans:
@@ -29,6 +30,7 @@ empty.md
 only_blank_lines.md
 Tags:
 ideas.md: python, project
+```
 
 ## Questions for Later
 
@@ -42,4 +44,4 @@ ideas.md: python, project
 Currently the path is hard coded for testing.
 Run the app with `uv run obsidian-vault-checker`.
 Do not run this against a live Obsidian vault just yet.
-The program must be run from the project root because test_vault is a relative path.
+The program must be run from the project root because `test_vault` is a relative path.
